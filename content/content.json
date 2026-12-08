@@ -1,632 +1,632 @@
 {
- "theme": {
-  "c1": "#8b5cf6",
-  "c2": "#6366f1",
-  "bg": "#f6f6f9",
-  "text": "#16161d",
-  "deco": ""
- },
- "site": {
-  "name": "Hasan Maruf",
-  "initials": "HM",
-  "logo": "",
-  "favicon": "",
-  "email": "maaruf.connect@gmail.com",
-  "phone": "+8801920669642",
-  "desc": "Video editing, motion graphics and visual storytelling for brands, businesses and creators.",
-  "social": [
-   {
-    "l": "YouTube",
-    "u": "#"
-   },
-   {
-    "l": "Instagram",
-    "u": "#"
-   },
-   {
-    "l": "LinkedIn",
-    "u": "#"
-   },
-   {
-    "l": "Behance",
-    "u": "#"
-   }
+  "theme": {
+    "c1": "#8b5cf6",
+    "c2": "#6366f1",
+    "bg": "#f6f6f9",
+    "text": "#16161d",
+    "deco": ""
+  },
+  "site": {
+    "name": "Hasan Maruf",
+    "initials": "HM",
+    "logo": "",
+    "favicon": "",
+    "email": "maaruf.connect@gmail.com",
+    "phone": "+8801920669642",
+    "desc": "Video editing, motion graphics and visual storytelling for brands, businesses and creators.",
+    "social": [
+      {
+        "l": "YouTube",
+        "u": "#"
+      },
+      {
+        "l": "Instagram",
+        "u": "#"
+      },
+      {
+        "l": "LinkedIn",
+        "u": "#"
+      },
+      {
+        "l": "Behance",
+        "u": "#"
+      }
+    ],
+    "whatsapp": "+8801920669642",
+    "online": [
+      {
+        "k": "facebook",
+        "l": "Facebook",
+        "u": ""
+      },
+      {
+        "k": "youtube",
+        "l": "YouTube",
+        "u": ""
+      },
+      {
+        "k": "linkedin",
+        "l": "LinkedIn",
+        "u": ""
+      },
+      {
+        "k": "instagram",
+        "l": "Instagram",
+        "u": ""
+      },
+      {
+        "k": "whatsapp",
+        "l": "WhatsApp",
+        "u": ""
+      }
+    ],
+    "title": "",
+    "footerText": "All rights reserved."
+  },
+  "hero": {
+    "pill": "Available for new projects",
+    "first": "Hasan",
+    "last": "Maruf",
+    "profession": "Video Editor & Visualizer",
+    "words": [
+      "Video Editor",
+      "Visualizer",
+      "Motion Graphics Artist",
+      "Graphic Designer",
+      "Creative Content Creator"
+    ],
+    "tagA": "Turning Ideas into",
+    "tagB": "Engaging Visual Stories.",
+    "intro": "Hi, I'm Hasan Maruf, a Video Editor and Visualizer passionate about turning ideas into engaging visual stories. I help brands, businesses, and content creators bring their vision to life through professional video editing, motion graphics, and creative visual content.",
+    "portrait": "assets/img/maruf-portrait.jpg",
+    "c1n": "50+",
+    "c1l": "Projects Created",
+    "c2n": "1",
+    "c2l": "Year Creating",
+    "photoStyle": "",
+    "photoScale": "",
+    "cards": ""
+  },
+  "stats": [
+    {
+      "pre": "",
+      "num": 50,
+      "suf": "+",
+      "label": "Projects Delivered"
+    },
+    {
+      "pre": "",
+      "num": 1,
+      "suf": "",
+      "label": "Year of Experience"
+    },
+    {
+      "pre": "",
+      "num": 24,
+      "suf": "/7",
+      "label": "Creative Support"
+    }
   ],
-  "whatsapp": "+8801920669642",
-  "online": [
-   {
-    "k": "facebook",
-    "l": "Facebook",
-    "u": ""
-   },
-   {
-    "k": "youtube",
-    "l": "YouTube",
-    "u": ""
-   },
-   {
-    "k": "linkedin",
-    "l": "LinkedIn",
-    "u": ""
-   },
-   {
-    "k": "instagram",
-    "l": "Instagram",
-    "u": ""
-   },
-   {
-    "k": "whatsapp",
-    "l": "WhatsApp",
-    "u": ""
-   }
+  "services": [
+    {
+      "i": "video",
+      "t": "Video Editing",
+      "tag": "Video",
+      "d": "Professional editing for engaging, high-quality video content.",
+      "long": "Professional editing for engaging, high-quality video content. Raw footage is shaped into a clear, well-paced story that suits your audience and the platform it will be shown on.",
+      "inc": [
+        "Footage review and selection",
+        "Cutting and pacing",
+        "Transitions and effects",
+        "Audio cleanup and mixing",
+        "Captions and subtitles",
+        "Export for your platform"
+      ],
+      "note": "Pricing on request",
+      "thumb": "",
+      "iconImg": "",
+      "work": "all"
+    },
+    {
+      "i": "grade",
+      "t": "Color Grading",
+      "tag": "Video",
+      "d": "Cinematic color enhancement for a polished, balanced, and consistent visual look.",
+      "long": "Cinematic color enhancement for a polished, balanced, and consistent visual look. Every shot is matched so the finished video feels unified from start to end.",
+      "inc": [
+        "Color correction",
+        "Cinematic color grading",
+        "Shot-to-shot consistency",
+        "Skin tone balancing",
+        "Look matched to your brand"
+      ],
+      "note": "Pricing on request",
+      "thumb": "",
+      "iconImg": "",
+      "work": "color-grading"
+    },
+    {
+      "i": "motion",
+      "t": "Motion Graphics",
+      "tag": "Animation",
+      "d": "Animated typography, visual elements, and dynamic graphics that make videos more engaging.",
+      "long": "Animated typography, visual elements, and dynamic graphics that make videos more engaging. Motion is used to guide attention and support the story, not to distract from it.",
+      "inc": [
+        "Animated typography",
+        "Animated titles and lower thirds",
+        "Logo animation",
+        "Dynamic transitions",
+        "Social-ready motion graphics"
+      ],
+      "note": "Pricing on request",
+      "thumb": "",
+      "iconImg": "",
+      "work": "motion-graphics"
+    },
+    {
+      "i": "design",
+      "t": "Graphic Design",
+      "tag": "Design",
+      "d": "Creating eye-catching designs for digital platforms, promotions, and brand communication.",
+      "long": "Creating eye-catching designs for digital platforms, promotions, and brand communication. Each design is built to look consistent and communicate clearly.",
+      "inc": [
+        "Social media graphics",
+        "Promotional materials",
+        "Thumbnails and banners",
+        "Brand communication visuals",
+        "Print and digital formats"
+      ],
+      "note": "Pricing on request",
+      "thumb": "",
+      "iconImg": "",
+      "work": "graphic-design"
+    },
+    {
+      "i": "book",
+      "t": "Book Cover Design",
+      "tag": "Publishing",
+      "d": "Designing creative, professional book covers that reflect each book's identity and story.",
+      "long": "Designing creative, professional book covers that reflect each book's identity and story. The cover is developed around your genre, audience and the feel of the book.",
+      "inc": [
+        "Cover concept and layout",
+        "Front, spine and back cover",
+        "Typography selection",
+        "Print-ready files",
+        "Digital cover versions"
+      ],
+      "note": "Pricing on request",
+      "thumb": "",
+      "iconImg": "",
+      "work": "book-cover-layout"
+    },
+    {
+      "i": "layout",
+      "t": "Book Layout & Typesetting",
+      "tag": "Publishing",
+      "d": "Formatting manuscripts into clean, organized, publication-ready book layouts.",
+      "long": "Formatting manuscripts into clean, organized, publication-ready book layouts. The result is easy to read and consistent from the first page to the last.",
+      "inc": [
+        "Interior page layout",
+        "Typography and spacing",
+        "Chapter and heading styles",
+        "Page numbers and running heads",
+        "Print and digital-ready files"
+      ],
+      "note": "Pricing on request",
+      "thumb": "",
+      "iconImg": "",
+      "work": "book-layout"
+    },
+    {
+      "i": "ads",
+      "t": "Meta Ads & Marketing",
+      "tag": "Marketing",
+      "d": "Helping businesses reach the right audience through Facebook and Instagram marketing campaigns.",
+      "long": "Helping businesses reach the right audience through Facebook and Instagram marketing campaigns. Campaigns are planned around your goals and the people you want to reach.",
+      "inc": [
+        "Campaign planning and setup",
+        "Audience targeting",
+        "Ad creative and copy",
+        "Facebook and Instagram placements",
+        "Performance tracking",
+        "Ongoing optimisation"
+      ],
+      "note": "Pricing on request",
+      "thumb": "",
+      "iconImg": "",
+      "work": "meta-ads"
+    }
   ],
-  "title": "",
-  "footerText": "All rights reserved."
- },
- "hero": {
-  "pill": "Available for new projects",
-  "first": "Hasan",
-  "last": "Maruf",
-  "profession": "Video Editor & Visualizer",
-  "words": [
-   "Video Editor",
-   "Visualizer",
-   "Motion Graphics Artist",
-   "Graphic Designer",
-   "Creative Content Creator"
+  "work": [
+    {
+      "url": "https://youtu.be/kmEUJYus_P4?si=LoC6XiLOCK1Wx0G8",
+      "cat": "long-form-video",
+      "img": "",
+      "title": "Long Form Video",
+      "all": "1",
+      "recent": ""
+    }
   ],
-  "tagA": "Turning Ideas into",
-  "tagB": "Engaging Visual Stories.",
-  "intro": "Hi, I'm Hasan Maruf, a Video Editor and Visualizer passionate about turning ideas into engaging visual stories. I help brands, businesses, and content creators bring their vision to life through professional video editing, motion graphics, and creative visual content.",
-  "portrait": "",
-  "c1n": "50+",
-  "c1l": "Projects Created",
-  "c2n": "1",
-  "c2l": "Year Creating",
-  "photoStyle": "",
-  "photoScale": "",
-  "cards": ""
- },
- "stats": [
-  {
-   "pre": "",
-   "num": 50,
-   "suf": "+",
-   "label": "Projects Delivered"
+  "about": {
+    "photo": "",
+    "bn": "1",
+    "bl": "Year Creating",
+    "eyebrow": "About Me",
+    "h1": "Creative work built on",
+    "h2": "clarity and craft",
+    "p1": "I turn raw footage and rough ideas into polished visual stories that feel purposeful from the first frame to the last.",
+    "p2": "Every project starts with understanding your goal and audience, so the final result looks great and does its job.",
+    "points": [
+      "Clear communication",
+      "Fast, reliable delivery",
+      "Revisions until it's right",
+      "Attention to detail"
+    ],
+    "photoStyle": ""
   },
-  {
-   "pre": "",
-   "num": 1,
-   "suf": "",
-   "label": "Year of Experience"
+  "tools": {
+    "h1": "Tools & ",
+    "h2": "Expertise",
+    "chips": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve",
+      "Photoshop",
+      "Illustrator",
+      "Blender"
+    ],
+    "marquee": [
+      "Video Editing",
+      "Motion Graphics",
+      "Visualization",
+      "Graphic Design",
+      "Colour Grading",
+      "Sound Design",
+      "Content Creation"
+    ]
   },
-  {
-   "pre": "",
-   "num": 24,
-   "suf": "/7",
-   "label": "Creative Support"
-  }
- ],
- "services": [
-  {
-   "i": "video",
-   "t": "Video Editing",
-   "tag": "Video",
-   "d": "Professional editing for engaging, high-quality video content.",
-   "long": "Professional editing for engaging, high-quality video content. Raw footage is shaped into a clear, well-paced story that suits your audience and the platform it will be shown on.",
-   "inc": [
-    "Footage review and selection",
-    "Cutting and pacing",
-    "Transitions and effects",
-    "Audio cleanup and mixing",
-    "Captions and subtitles",
-    "Export for your platform"
-   ],
-   "note": "Pricing on request",
-   "thumb": "",
-   "iconImg": "",
-   "work": "all"
-  },
-  {
-   "i": "grade",
-   "t": "Color Grading",
-   "tag": "Video",
-   "d": "Cinematic color enhancement for a polished, balanced, and consistent visual look.",
-   "long": "Cinematic color enhancement for a polished, balanced, and consistent visual look. Every shot is matched so the finished video feels unified from start to end.",
-   "inc": [
-    "Color correction",
-    "Cinematic color grading",
-    "Shot-to-shot consistency",
-    "Skin tone balancing",
-    "Look matched to your brand"
-   ],
-   "note": "Pricing on request",
-   "thumb": "",
-   "iconImg": "",
-   "work": "color-grading"
-  },
-  {
-   "i": "motion",
-   "t": "Motion Graphics",
-   "tag": "Animation",
-   "d": "Animated typography, visual elements, and dynamic graphics that make videos more engaging.",
-   "long": "Animated typography, visual elements, and dynamic graphics that make videos more engaging. Motion is used to guide attention and support the story, not to distract from it.",
-   "inc": [
-    "Animated typography",
-    "Animated titles and lower thirds",
-    "Logo animation",
-    "Dynamic transitions",
-    "Social-ready motion graphics"
-   ],
-   "note": "Pricing on request",
-   "thumb": "",
-   "iconImg": "",
-   "work": "motion-graphics"
-  },
-  {
-   "i": "design",
-   "t": "Graphic Design",
-   "tag": "Design",
-   "d": "Creating eye-catching designs for digital platforms, promotions, and brand communication.",
-   "long": "Creating eye-catching designs for digital platforms, promotions, and brand communication. Each design is built to look consistent and communicate clearly.",
-   "inc": [
-    "Social media graphics",
-    "Promotional materials",
-    "Thumbnails and banners",
-    "Brand communication visuals",
-    "Print and digital formats"
-   ],
-   "note": "Pricing on request",
-   "thumb": "",
-   "iconImg": "",
-   "work": "graphic-design"
-  },
-  {
-   "i": "book",
-   "t": "Book Cover Design",
-   "tag": "Publishing",
-   "d": "Designing creative, professional book covers that reflect each book's identity and story.",
-   "long": "Designing creative, professional book covers that reflect each book's identity and story. The cover is developed around your genre, audience and the feel of the book.",
-   "inc": [
-    "Cover concept and layout",
-    "Front, spine and back cover",
-    "Typography selection",
-    "Print-ready files",
-    "Digital cover versions"
-   ],
-   "note": "Pricing on request",
-   "thumb": "",
-   "iconImg": "",
-   "work": "book-cover-layout"
-  },
-  {
-   "i": "layout",
-   "t": "Book Layout & Typesetting",
-   "tag": "Publishing",
-   "d": "Formatting manuscripts into clean, organized, publication-ready book layouts.",
-   "long": "Formatting manuscripts into clean, organized, publication-ready book layouts. The result is easy to read and consistent from the first page to the last.",
-   "inc": [
-    "Interior page layout",
-    "Typography and spacing",
-    "Chapter and heading styles",
-    "Page numbers and running heads",
-    "Print and digital-ready files"
-   ],
-   "note": "Pricing on request",
-   "thumb": "",
-   "iconImg": "",
-   "work": "book-layout"
-  },
-  {
-   "i": "ads",
-   "t": "Meta Ads & Marketing",
-   "tag": "Marketing",
-   "d": "Helping businesses reach the right audience through Facebook and Instagram marketing campaigns.",
-   "long": "Helping businesses reach the right audience through Facebook and Instagram marketing campaigns. Campaigns are planned around your goals and the people you want to reach.",
-   "inc": [
-    "Campaign planning and setup",
-    "Audience targeting",
-    "Ad creative and copy",
-    "Facebook and Instagram placements",
-    "Performance tracking",
-    "Ongoing optimisation"
-   ],
-   "note": "Pricing on request",
-   "thumb": "",
-   "iconImg": "",
-   "work": "meta-ads"
-  }
- ],
- "work": [
-  {
-   "url": "https://youtu.be/kmEUJYus_P4?si=LoC6XiLOCK1Wx0G8",
-   "cat": "long-form-video",
-   "img": "",
-   "title": "Long Form Video",
-   "all": "1",
-   "recent": ""
-  }
- ],
- "about": {
-  "photo": "",
-  "bn": "1",
-  "bl": "Year Creating",
-  "eyebrow": "About Me",
-  "h1": "Creative work built on",
-  "h2": "clarity and craft",
-  "p1": "I turn raw footage and rough ideas into polished visual stories that feel purposeful from the first frame to the last.",
-  "p2": "Every project starts with understanding your goal and audience, so the final result looks great and does its job.",
-  "points": [
-   "Clear communication",
-   "Fast, reliable delivery",
-   "Revisions until it's right",
-   "Attention to detail"
+  "testimonials": [
+    {
+      "q": "Hasan understood what I wanted from the very first call. He sent a clear first draft, listened carefully to my notes, and delivered the final video exactly when he said he would. It was an easy, stress-free process from start to finish.",
+      "n": "Michael Carter",
+      "r": "Brand Owner",
+      "tag": "Video Editing",
+      "sample": true,
+      "ini": "",
+      "a1": "",
+      "a2": ""
+    },
+    {
+      "q": "The animated titles gave our video a polished feel without pulling attention from the message. Communication was excellent throughout, and every change I asked for was handled quickly and politely.",
+      "n": "Sarah Whitfield",
+      "r": "Marketing Manager",
+      "tag": "Motion Graphics",
+      "sample": true,
+      "ini": "",
+      "a1": "",
+      "a2": ""
+    },
+    {
+      "q": "I was nervous about handing over the look of my book, but Hasan took the time to understand the story first. The cover he designed felt like it had always belonged to the book.",
+      "n": "Emily Harper",
+      "r": "Author",
+      "tag": "Book Cover Design",
+      "sample": true,
+      "ini": "",
+      "a1": "",
+      "a2": ""
+    },
+    {
+      "q": "He gets the pacing right. My videos feel tighter and easier to watch, and I never had to chase him for updates. Reliable and a pleasure to work with.",
+      "n": "James Whitaker",
+      "r": "Content Creator",
+      "tag": "Video Editing",
+      "sample": true,
+      "ini": "",
+      "a1": "",
+      "a2": ""
+    },
+    {
+      "q": "Hasan explained everything in plain language, which I really appreciated. The ad visuals were consistent and well thought out, and he was always quick to answer my questions.",
+      "n": "Olivia Bennett",
+      "r": "Small Business Owner",
+      "tag": "Meta Ads & Marketing",
+      "sample": true,
+      "ini": "",
+      "a1": "",
+      "a2": ""
+    },
+    {
+      "q": "The colour grade pulled all of my footage together into one consistent look. He took feedback well and was happy to keep fine-tuning until I was completely satisfied.",
+      "n": "Daniel Brooks",
+      "r": "Podcast Host",
+      "tag": "Color Grading",
+      "sample": true,
+      "ini": "",
+      "a1": "",
+      "a2": ""
+    },
+    {
+      "q": "Clean, careful and organised. The layout was easy to read and every page felt consistent. When I spotted a small issue, it was fixed straight away with no fuss.",
+      "n": "Charlotte Hughes",
+      "r": "Publisher",
+      "tag": "Book Layout & Typesetting",
+      "sample": true,
+      "ini": "",
+      "a1": "",
+      "a2": ""
+    },
+    {
+      "q": "Professional from start to finish. The designs matched our brand, and the whole process was clear, with sensible timelines and honest updates along the way.",
+      "n": "Ryan Mitchell",
+      "r": "Founder",
+      "tag": "Graphic Design",
+      "sample": true,
+      "ini": "",
+      "a1": "",
+      "a2": ""
+    },
+    {
+      "q": "Working with Hasan took a weight off my shoulders. He handled a tight turnaround calmly, kept me informed at every step, and the finished videos looked great.",
+      "n": "Hannah Collins",
+      "r": "Course Creator",
+      "tag": "Video Editing",
+      "sample": true,
+      "ini": "",
+      "a1": "",
+      "a2": ""
+    },
+    {
+      "q": "He brings good ideas as well as good technique. When something wasn't working, he suggested a better approach instead of simply following instructions. I would happily work with him again.",
+      "n": "Thomas Reynolds",
+      "r": "Creative Director",
+      "tag": "Motion Graphics",
+      "sample": true,
+      "ini": "",
+      "a1": "",
+      "a2": ""
+    }
   ],
-  "photoStyle": ""
- },
- "tools": {
-  "h1": "Tools & ",
-  "h2": "Expertise",
-  "chips": [
-   "Premiere Pro",
-   "After Effects",
-   "DaVinci Resolve",
-   "Photoshop",
-   "Illustrator",
-   "Blender"
+  "cta": {
+    "h1": "Let's create something",
+    "h2": "worth watching",
+    "text": "Tell me about your project and let's bring it to life together.",
+    "btn": "Start a Project"
+  },
+  "servicesPage": {
+    "eyebrow": "My Services",
+    "h1": "Creative services for",
+    "h2": "stories that stand out",
+    "intro": "Every project starts with a conversation about your goals, audience and timeline. I then share work for your feedback, refine it together, and deliver final files that are ready for the platform you need.",
+    "ctaH1": "Have a project in",
+    "ctaH2": "mind?",
+    "ctaText": "Tell me what you need and let's talk about how I can help.",
+    "ctaBtn": "Get in Touch"
+  },
+  "workPage": {
+    "eyebrow": "My Work",
+    "h1": "Some of my",
+    "h2": "work",
+    "intro": "A selection of projects across video, design and publishing. Click any project to view it larger.",
+    "ctaH1": "Like what you",
+    "ctaH2": "see?",
+    "ctaText": "Tell me about your project and let's create something together.",
+    "ctaBtn": "Start a Project",
+    "allMode": "picked",
+    "allLabel": "All Videos"
+  },
+  "workCats": [
+    {
+      "slug": "short-form-video",
+      "label": "Short Form Video",
+      "ratio": "9:16",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "long-form-video",
+      "label": "Long Form Video",
+      "ratio": "16:9",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "reels",
+      "label": "Reels",
+      "ratio": "9:16",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "motion-graphics",
+      "label": "Motion Graphics",
+      "ratio": "16:9",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "graphic-design",
+      "label": "Graphic Design",
+      "ratio": "1:1",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "saas",
+      "label": "SaaS",
+      "ratio": "16:9",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "animation",
+      "label": "Animation",
+      "ratio": "16:9",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "documentary",
+      "label": "Documentary",
+      "ratio": "16:9",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "promotional-content",
+      "label": "Promotional Content",
+      "ratio": "16:9",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "commercial",
+      "label": "Commercial",
+      "ratio": "16:9",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "cinematic-video",
+      "label": "Cinematic Video",
+      "ratio": "16:9",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "book-cover-layout",
+      "label": "Book Cover & Layout",
+      "ratio": "auto",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "color-grading",
+      "label": "Color Grading",
+      "ratio": "16:9",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "book-layout",
+      "label": "Book Layout & Typesetting",
+      "ratio": "auto",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "meta-ads",
+      "label": "Meta Ads & Marketing",
+      "ratio": "auto",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    }
   ],
-  "marquee": [
-   "Video Editing",
-   "Motion Graphics",
-   "Visualization",
-   "Graphic Design",
-   "Colour Grading",
-   "Sound Design",
-   "Content Creation"
-  ]
- },
- "testimonials": [
-  {
-   "q": "Hasan understood what I wanted from the very first call. He sent a clear first draft, listened carefully to my notes, and delivered the final video exactly when he said he would. It was an easy, stress-free process from start to finish.",
-   "n": "Michael Carter",
-   "r": "Brand Owner",
-   "tag": "Video Editing",
-   "sample": true,
-   "ini": "",
-   "a1": "",
-   "a2": ""
+  "aboutPage": {
+    "eyebrow": "About Me",
+    "h1": "Behind every frame",
+    "h2": "there's a story",
+    "intro": "A little about who I am, how I think, and how I like to work with the people I create for.",
+    "portrait": "",
+    "open": "I believe every good video starts with a clear idea and ends with a feeling.",
+    "paras": [
+      "I'm Hasan Maruf, a video editor and visualizer. I turn ideas into visual stories, whether that means shaping raw footage into a finished video, adding motion graphics, or designing the visuals around it.",
+      "Before I touch a timeline, I like to understand what you want people to feel and do after watching. That shapes the pacing, the music, the colour and every cut that follows.",
+      "I work closely with the people I create for. I share early drafts, listen carefully to feedback, and refine the work together until it feels right.",
+      "Alongside video, I design book covers and layouts and help businesses reach the right audience with Meta ads, so your story looks consistent wherever people find it."
+    ],
+    "sigName": "Hasan Maruf",
+    "sigTitle": "Video Editor & Visualizer",
+    "ctaH1": "Let's work",
+    "ctaH2": "together",
+    "ctaText": "Tell me about your idea and let's turn it into something people remember.",
+    "ctaBtn": "Start a Project",
+    "ctaBtn2": "View My Work"
   },
-  {
-   "q": "The animated titles gave our video a polished feel without pulling attention from the message. Communication was excellent throughout, and every change I asked for was handled quickly and politely.",
-   "n": "Sarah Whitfield",
-   "r": "Marketing Manager",
-   "tag": "Motion Graphics",
-   "sample": true,
-   "ini": "",
-   "a1": "",
-   "a2": ""
+  "testimonialsPage": {
+    "eyebrow": "Testimonials",
+    "h1": "Kind words from",
+    "h2": "people I've worked with",
+    "intro": "Here's what clients say about working together. Select any review to read it in full at the top.",
+    "ctaH1": "Ready to work",
+    "ctaH2": "together?",
+    "ctaText": "Tell me about your project and let's create something you'll be proud of.",
+    "ctaBtn": "Start a Project"
   },
-  {
-   "q": "I was nervous about handing over the look of my book, but Hasan took the time to understand the story first. The cover he designed felt like it had always belonged to the book.",
-   "n": "Emily Harper",
-   "r": "Author",
-   "tag": "Book Cover Design",
-   "sample": true,
-   "ini": "",
-   "a1": "",
-   "a2": ""
+  "contactPage": {
+    "eyebrow": "Contact",
+    "h1": "Let's talk about",
+    "h2": "your next project",
+    "intro": "Have an idea or a project in mind? Send me a message and I'll get back to you.",
+    "formH": "Send a Message",
+    "formSub": "Tell me a little about what you need.",
+    "privacy": "Your details stay private and are only used to reply to you.",
+    "sentH": "Message Sent",
+    "sentText": "Thank you for reaching out. I'll read your message and reply as soon as I can.",
+    "again": "Write Another Message",
+    "onlineH": "Find Me Online",
+    "hintEmail": "Send me the details of your project",
+    "hintPhone": "Call me directly",
+    "hintWa": "Message me on WhatsApp"
   },
-  {
-   "q": "He gets the pacing right. My videos feel tighter and easier to watch, and I never had to chase him for updates. Reliable and a pleasure to work with.",
-   "n": "James Whitaker",
-   "r": "Content Creator",
-   "tag": "Video Editing",
-   "sample": true,
-   "ini": "",
-   "a1": "",
-   "a2": ""
+  "home": {
+    "svcE": "What I Do",
+    "svcH1": "Services built to",
+    "svcH2": "make you stand out",
+    "workE": "Featured Work",
+    "workH1": "Recent",
+    "workH2": "projects",
+    "workBtn": "View Full Portfolio",
+    "toolsE": "Toolkit",
+    "testE": "Testimonials",
+    "testH1": "Kind words from",
+    "testH2": "clients",
+    "testBtn": "Read All Testimonials",
+    "svcLink": "See the work"
   },
-  {
-   "q": "Hasan explained everything in plain language, which I really appreciated. The ad visuals were consistent and well thought out, and he was always quick to answer my questions.",
-   "n": "Olivia Bennett",
-   "r": "Small Business Owner",
-   "tag": "Meta Ads & Marketing",
-   "sample": true,
-   "ini": "",
-   "a1": "",
-   "a2": ""
+  "teamPage": {
+    "on": "0",
+    "navLabel": "Team",
+    "eyebrow": "Our Team",
+    "h1": "Meet the",
+    "h2": "people behind the work",
+    "intro": "A small team of editors and designers. Open a profile to see their work and contact them directly.",
+    "btn": "View profile",
+    "workH": "Sample work",
+    "contactH": "Contact",
+    "contactSub": "Tell {name} about your project and they will get back to you.",
+    "home": "0",
+    "allBtn": "Meet the whole team"
   },
-  {
-   "q": "The colour grade pulled all of my footage together into one consistent look. He took feedback well and was happy to keep fine-tuning until I was completely satisfied.",
-   "n": "Daniel Brooks",
-   "r": "Podcast Host",
-   "tag": "Color Grading",
-   "sample": true,
-   "ini": "",
-   "a1": "",
-   "a2": ""
-  },
-  {
-   "q": "Clean, careful and organised. The layout was easy to read and every page felt consistent. When I spotted a small issue, it was fixed straight away with no fuss.",
-   "n": "Charlotte Hughes",
-   "r": "Publisher",
-   "tag": "Book Layout & Typesetting",
-   "sample": true,
-   "ini": "",
-   "a1": "",
-   "a2": ""
-  },
-  {
-   "q": "Professional from start to finish. The designs matched our brand, and the whole process was clear, with sensible timelines and honest updates along the way.",
-   "n": "Ryan Mitchell",
-   "r": "Founder",
-   "tag": "Graphic Design",
-   "sample": true,
-   "ini": "",
-   "a1": "",
-   "a2": ""
-  },
-  {
-   "q": "Working with Hasan took a weight off my shoulders. He handled a tight turnaround calmly, kept me informed at every step, and the finished videos looked great.",
-   "n": "Hannah Collins",
-   "r": "Course Creator",
-   "tag": "Video Editing",
-   "sample": true,
-   "ini": "",
-   "a1": "",
-   "a2": ""
-  },
-  {
-   "q": "He brings good ideas as well as good technique. When something wasn't working, he suggested a better approach instead of simply following instructions. I would happily work with him again.",
-   "n": "Thomas Reynolds",
-   "r": "Creative Director",
-   "tag": "Motion Graphics",
-   "sample": true,
-   "ini": "",
-   "a1": "",
-   "a2": ""
-  }
- ],
- "cta": {
-  "h1": "Let's create something",
-  "h2": "worth watching",
-  "text": "Tell me about your project and let's bring it to life together.",
-  "btn": "Start a Project"
- },
- "servicesPage": {
-  "eyebrow": "My Services",
-  "h1": "Creative services for",
-  "h2": "stories that stand out",
-  "intro": "Every project starts with a conversation about your goals, audience and timeline. I then share work for your feedback, refine it together, and deliver final files that are ready for the platform you need.",
-  "ctaH1": "Have a project in",
-  "ctaH2": "mind?",
-  "ctaText": "Tell me what you need and let's talk about how I can help.",
-  "ctaBtn": "Get in Touch"
- },
- "workPage": {
-  "eyebrow": "My Work",
-  "h1": "Some of my",
-  "h2": "work",
-  "intro": "A selection of projects across video, design and publishing. Click any project to view it larger.",
-  "ctaH1": "Like what you",
-  "ctaH2": "see?",
-  "ctaText": "Tell me about your project and let's create something together.",
-  "ctaBtn": "Start a Project",
-  "allMode": "picked",
-  "allLabel": "All Videos"
- },
- "workCats": [
-  {
-   "slug": "short-form-video",
-   "label": "Short Form Video",
-   "ratio": "9:16",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "long-form-video",
-   "label": "Long Form Video",
-   "ratio": "16:9",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "reels",
-   "label": "Reels",
-   "ratio": "9:16",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "motion-graphics",
-   "label": "Motion Graphics",
-   "ratio": "16:9",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "graphic-design",
-   "label": "Graphic Design",
-   "ratio": "1:1",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "saas",
-   "label": "SaaS",
-   "ratio": "16:9",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "animation",
-   "label": "Animation",
-   "ratio": "16:9",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "documentary",
-   "label": "Documentary",
-   "ratio": "16:9",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "promotional-content",
-   "label": "Promotional Content",
-   "ratio": "16:9",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "commercial",
-   "label": "Commercial",
-   "ratio": "16:9",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "cinematic-video",
-   "label": "Cinematic Video",
-   "ratio": "16:9",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "book-cover-layout",
-   "label": "Book Cover & Layout",
-   "ratio": "auto",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "color-grading",
-   "label": "Color Grading",
-   "ratio": "16:9",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "book-layout",
-   "label": "Book Layout & Typesetting",
-   "ratio": "auto",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  },
-  {
-   "slug": "meta-ads",
-   "label": "Meta Ads & Marketing",
-   "ratio": "auto",
-   "custom": "",
-   "cols": "",
-   "layout": "",
-   "fit": "cover"
-  }
- ],
- "aboutPage": {
-  "eyebrow": "About Me",
-  "h1": "Behind every frame",
-  "h2": "there's a story",
-  "intro": "A little about who I am, how I think, and how I like to work with the people I create for.",
-  "portrait": "",
-  "open": "I believe every good video starts with a clear idea and ends with a feeling.",
-  "paras": [
-   "I'm Hasan Maruf, a video editor and visualizer. I turn ideas into visual stories, whether that means shaping raw footage into a finished video, adding motion graphics, or designing the visuals around it.",
-   "Before I touch a timeline, I like to understand what you want people to feel and do after watching. That shapes the pacing, the music, the colour and every cut that follows.",
-   "I work closely with the people I create for. I share early drafts, listen carefully to feedback, and refine the work together until it feels right.",
-   "Alongside video, I design book covers and layouts and help businesses reach the right audience with Meta ads, so your story looks consistent wherever people find it."
-  ],
-  "sigName": "Hasan Maruf",
-  "sigTitle": "Video Editor & Visualizer",
-  "ctaH1": "Let's work",
-  "ctaH2": "together",
-  "ctaText": "Tell me about your idea and let's turn it into something people remember.",
-  "ctaBtn": "Start a Project",
-  "ctaBtn2": "View My Work"
- },
- "testimonialsPage": {
-  "eyebrow": "Testimonials",
-  "h1": "Kind words from",
-  "h2": "people I've worked with",
-  "intro": "Here's what clients say about working together. Select any review to read it in full at the top.",
-  "ctaH1": "Ready to work",
-  "ctaH2": "together?",
-  "ctaText": "Tell me about your project and let's create something you'll be proud of.",
-  "ctaBtn": "Start a Project"
- },
- "contactPage": {
-  "eyebrow": "Contact",
-  "h1": "Let's talk about",
-  "h2": "your next project",
-  "intro": "Have an idea or a project in mind? Send me a message and I'll get back to you.",
-  "formH": "Send a Message",
-  "formSub": "Tell me a little about what you need.",
-  "privacy": "Your details stay private and are only used to reply to you.",
-  "sentH": "Message Sent",
-  "sentText": "Thank you for reaching out. I'll read your message and reply as soon as I can.",
-  "again": "Write Another Message",
-  "onlineH": "Find Me Online",
-  "hintEmail": "Send me the details of your project",
-  "hintPhone": "Call me directly",
-  "hintWa": "Message me on WhatsApp"
- },
- "home": {
-  "svcE": "What I Do",
-  "svcH1": "Services built to",
-  "svcH2": "make you stand out",
-  "workE": "Featured Work",
-  "workH1": "Recent",
-  "workH2": "projects",
-  "workBtn": "View Full Portfolio",
-  "toolsE": "Toolkit",
-  "testE": "Testimonials",
-  "testH1": "Kind words from",
-  "testH2": "clients",
-  "testBtn": "Read All Testimonials",
-  "svcLink": "See the work"
- },
- "teamPage": {
-  "on": "0",
-  "navLabel": "Team",
-  "eyebrow": "Our Team",
-  "h1": "Meet the",
-  "h2": "people behind the work",
-  "intro": "A small team of editors and designers. Open a profile to see their work and contact them directly.",
-  "btn": "View profile",
-  "workH": "Sample work",
-  "contactH": "Contact",
-  "contactSub": "Tell {name} about your project and they will get back to you.",
-  "home": "0",
-  "allBtn": "Meet the whole team"
- },
- "team": []
+  "team": []
 }
