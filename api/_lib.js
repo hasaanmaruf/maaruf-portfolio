@@ -65,7 +65,7 @@ export async function readJsonBody(req) {
 
 async function writeBlob(pathname, body, contentType) {
   await put(pathname, body, {
-    access: 'private',
+    access: 'public',
     token: TOKEN,
     addRandomSuffix: false,
     allowOverwrite: true,
