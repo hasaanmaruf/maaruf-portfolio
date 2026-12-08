@@ -1,11 +1,12 @@
 // Shared helpers for the portfolio admin API.
-// Storage: Vercel Blob (all objects private, read back server-side only).
+// Storage: Vercel Blob. Reads resolve a blob's URL with head() and fetch
+// it (@vercel/blob v1.x has no server-side `get` export); writes use put().
 // Auth: a single admin account in Blob; sessions are HMAC-signed cookies.
 import { createRequire } from 'node:module';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import crypto from 'node:crypto';
-import { put, head, del, get as blobGet } from '@vercel/blob';
+import { put, head, del } from '@vercel/blob';
 
 const TOKEN = process.env.BLOB_READ_WRITE_TOKEN || '';
 export const hasStorage = !!TOKEN;
@@ -75,19 +76,15 @@ async function writeBlob(pathname, body, contentType) {
 
 async function readBlobBuffer(pathname) {
   if (!TOKEN) return null;
-  // Preferred: SDK get() with private access.
-  try {
-    const r = await blobGet(pathname, { access: 'private', token: TOKEN });
-    if (r && r.stream) {
-      const buf = Buffer.from(await new Response(r.stream).arrayBuffer());
-      return { buffer: buf, contentType: r.contentType || (r.blob && r.blob.contentType) || '' };
-    }
-    if (r == null) return null;
-  } catch { /* fall through to head+fetch */ }
+  // @vercel/blob v1.x exports no `get` — resolve the blob's URL with
+  // head() (which throws when the blob does not exist) and fetch it.
+  // The store is public-access, so the URL is directly fetchable; the
+  // Authorization header is sent first in case that ever changes.
   try {
     const meta = await head(pathname, { token: TOKEN });
     if (!meta) return null;
     const url = meta.downloadUrl || meta.url;
+    if (!url) return null;
     let resp = await fetch(url, { headers: { authorization: 'Bearer ' + TOKEN } });
     if (!resp.ok) resp = await fetch(url);
     if (!resp.ok) return null;
