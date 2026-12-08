@@ -1,3 +1,1 @@
-{
-  "cleanUrls": true
-}
+{"cleanUrls":true,"rewrites":[{"destination":"/api/messages?id=:id","source":"/api/messages/:id"},{"destination":"/api/media?key=:key","source":"/api/media/:key"},{"destination":"/api/img?key=:key","source":"/api/img/:key"}]}
