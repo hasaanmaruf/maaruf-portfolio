@@ -92,3 +92,4 @@ what `admin.js` expects (it drops back to the sign-in screen).
 - Authenticated non-GET requests with an `Origin` header from a
   different host are rejected (basic CSRF guard); the admin panel is
   same-origin, so it is unaffected.
+
