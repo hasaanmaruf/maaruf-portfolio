@@ -293,3 +293,10 @@ body{font-size:1rem}
 *{cursor:auto!important}
 a,button,.btn,[role="button"]{cursor:pointer!important}
 input,textarea{cursor:text!important}
+
+/* ===== YouTube-style play button + mobile single column (user-approved 2026-12-09) ===== */
+.pl{width:48px;height:48px;background:#FF0000;box-shadow:0 8px 22px -6px rgba(255,0,0,.55);color:#fff}
+.pl svg{width:19px;margin-left:2px}
+.wt.r916 .pl{width:44px;height:44px}
+.proj .pl{opacity:1}
+@media(max-width:640px){.wg.r169{grid-template-columns:1fr}}
