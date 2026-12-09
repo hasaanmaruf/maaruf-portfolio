@@ -300,3 +300,5 @@ input,textarea{cursor:text!important}
 .wt.r916 .pl{width:44px;height:44px}
 .proj .pl{opacity:1}
 @media(max-width:640px){.wg.r169{grid-template-columns:1fr}}
+/* Mobile fix: grids of 16:9 videos go single column; 9:16 reels stay 2-up (2026-12-09) */
+@media(max-width:640px){.xg:has(.wt[data-r="16:9"]){--c:1}}
