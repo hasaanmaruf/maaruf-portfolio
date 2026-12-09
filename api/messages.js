@@ -18,7 +18,7 @@ export default async function handler(req, res) {
     const items = await getMessages();
     const next = items.filter(m => String(m.id) !== id);
     if (next.length === items.length) return sendJson(res, 404, { error: 'Message not found.' });
-    await saveMessages(next);
+    try { await saveMessages(next); } catch (e) { return sendJson(res, 500, { error: e.message || 'Could not save.' }); }
     return sendJson(res, 200, { ok: true });
   }
   return methodNotAllowed(res);

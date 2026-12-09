@@ -85,8 +85,12 @@ async function readBlobBuffer(pathname) {
     if (!meta) return null;
     const url = meta.downloadUrl || meta.url;
     if (!url) return null;
-    let resp = await fetch(url, { headers: { authorization: 'Bearer ' + TOKEN } });
-    if (!resp.ok) resp = await fetch(url);
+    // The public blob URL is CDN-cached, so a plain fetch can return the
+    // previous version for a while after an overwrite. Cache-bust every
+    // read so a read-after-write sees the latest bytes.
+    const bust = (url.includes('?') ? '&' : '?') + 'v=' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+    let resp = await fetch(url + bust, { cache: 'no-store', headers: { authorization: 'Bearer ' + TOKEN } });
+    if (!resp.ok) resp = await fetch(url + bust, { cache: 'no-store' });
     if (!resp.ok) return null;
     return {
       buffer: Buffer.from(await resp.arrayBuffer()),
@@ -102,7 +106,21 @@ async function readJsonBlob(pathname, fallback) {
 }
 
 async function writeJsonBlob(pathname, value) {
-  await writeBlob(pathname, JSON.stringify(value), 'application/json');
+  const body = JSON.stringify(value);
+  // Write, then read back (cache-busted) and only report success once
+  // the stored bytes match what was written. Blob reads can lag behind
+  // an overwrite; without this check a save could claim success while a
+  // later read still serves the old copy — which is how a deleted item
+  // once "came back" in the admin. Retries the write if the read-back
+  // does not match, and throws after the last attempt so the caller can
+  // surface an honest error instead of a false "Saved".
+  for (let attempt = 0; attempt < 5; attempt++) {
+    await writeBlob(pathname, body, 'application/json');
+    await new Promise(r => setTimeout(r, 300 * (attempt + 1)));
+    const back = await readBlobBuffer(pathname);
+    if (back && back.buffer.toString('utf8') === body) return;
+  }
+  throw new Error('Storage did not confirm the save. Please try again.');
 }
 
 export async function deleteBlob(pathname) {

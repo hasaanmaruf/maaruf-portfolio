@@ -22,7 +22,7 @@ export default async function handler(req, res) {
       return sendJson(res, 400, { error: 'Invalid content.' });
     }
     await ensureOriginal();
-    await saveContent(content);
+    try { await saveContent(content); } catch (e) { return sendJson(res, 500, { error: e.message || 'Could not save.' }); }
     return sendJson(res, 200, { ok: true, hash: contentHash(content) });
   }
   return methodNotAllowed(res);

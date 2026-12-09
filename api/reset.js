@@ -17,6 +17,6 @@ export default async function handler(req, res) {
   const restored = JSON.parse(JSON.stringify(original));
   const current = await getContent();
   if (current && current.theme) restored.theme = current.theme;
-  await saveContent(restored);
+  try { await saveContent(restored); } catch (e) { return sendJson(res, 500, { error: e.message || 'Could not save.' }); }
   return sendJson(res, 200, { ok: true, hash: contentHash(restored) });
 }
