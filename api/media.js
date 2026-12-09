@@ -25,7 +25,7 @@ export default async function handler(req, res) {
     const next = index.filter(x => x.key !== key);
     if (next.length === index.length) return sendJson(res, 404, { error: 'Image not found.' });
     await deleteBlob(IMG_PREFIX + key);
-    await saveMediaIndex(next);
+    try { await saveMediaIndex(next); } catch (e) { return sendJson(res, 500, { error: e.message || 'Could not save.' }); }
     return sendJson(res, 200, { ok: true });
   }
   return methodNotAllowed(res);
