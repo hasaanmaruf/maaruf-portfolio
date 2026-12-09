@@ -363,7 +363,31 @@
       "cat": "ai-story-video",
       "img": "",
       "title": "Story Ai Video",
-      "all": "",
+      "all": "1",
+      "recent": ""
+    },
+    {
+      "url": "https://youtu.be/QMm4fmYZPSU",
+      "cat": "long-form-video",
+      "img": "",
+      "title": "Promo",
+      "all": "1",
+      "recent": ""
+    },
+    {
+      "url": "https://youtu.be/sTArsMr4Ggw",
+      "cat": "animation",
+      "img": "",
+      "title": "Ghibili Animation",
+      "all": "1",
+      "recent": ""
+    },
+    {
+      "url": "https://youtu.be/IcpEGq90KSE",
+      "cat": "documentary",
+      "img": "",
+      "title": "Documentery",
+      "all": "1",
       "recent": ""
     }
   ],
