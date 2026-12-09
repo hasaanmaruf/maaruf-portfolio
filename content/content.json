@@ -357,6 +357,14 @@
       "title": "Cinematic",
       "all": "",
       "recent": ""
+    },
+    {
+      "url": "https://youtu.be/l6XcEqPFjM4",
+      "cat": "ai-story-video",
+      "img": "",
+      "title": "Story Ai Video",
+      "all": "",
+      "recent": ""
     }
   ],
   "about": {
@@ -658,6 +666,15 @@
       "slug": "meta-ads",
       "label": "Meta Ads & Marketing",
       "ratio": "auto",
+      "custom": "",
+      "cols": "",
+      "layout": "",
+      "fit": "cover"
+    },
+    {
+      "slug": "ai-story-video",
+      "label": "Ai Story Video",
+      "ratio": "16:9",
       "custom": "",
       "cols": "",
       "layout": "",
