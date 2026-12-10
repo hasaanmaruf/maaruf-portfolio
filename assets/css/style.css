@@ -302,3 +302,12 @@ input,textarea{cursor:text!important}
 @media(max-width:640px){.wg.r169{grid-template-columns:1fr}}
 /* Mobile fix: grids of 16:9 videos go single column; 9:16 reels stay 2-up (2026-12-09) */
 @media(max-width:640px){.xg:has(.wt[data-r="16:9"]){--c:1}}
+
+/* Mobile fix: home Recent projects 16:9 cards single column, full width; 9:16 reels stay 2-up (2026-12-10) */
+@media(max-width:640px){
+.rcg>.proj[data-r="16:9"]{flex-basis:100%;aspect-ratio:16/9}
+.rcg .proj .pl{width:48px;height:48px}
+.rcg .proj .pl svg{width:19px}
+.rcg .proj .ov{opacity:1;padding:38px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff}
+.rcg .proj .ov h3{font-size:.95rem;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
