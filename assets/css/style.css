@@ -311,3 +311,5 @@ input,textarea{cursor:text!important}
 .rcg .proj .ov{opacity:1;padding:38px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff}
 .rcg .proj .ov h3{font-size:.95rem;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 }
+
+.wtt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
