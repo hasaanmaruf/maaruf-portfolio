@@ -25,3 +25,11 @@ body{overflow-x:hidden}.a-login{max-width:420px;margin:12vh auto 0;padding:40px 
 
 .amg{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))!important;gap:16px!important}.amg img{aspect-ratio:1;width:100%;object-fit:cover;border-radius:12px}
 .modal>div{max-width:min(1100px,94vw)!important}
+.add-reel{border:1px solid var(--c2);border-radius:16px;padding:18px;margin:14px 0;background:color-mix(in srgb,var(--c2) 7%,transparent)}
+.add-reel h4{margin:0 0 6px;font-size:1.05rem}.add-reel-row{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.reel-prev{position:relative;width:126px;aspect-ratio:9/16;flex:none;border-radius:14px;background:#111 center/cover no-repeat;color:#fff;overflow:hidden;border:1px solid var(--ln)}
+.reel-prev .pl{position:absolute;inset:0;margin:auto;width:44px;height:44px;border-radius:50%;background:#FF0000;display:grid;place-items:center;font-size:17px}
+.reel-prev-t{position:absolute;left:0;right:0;bottom:0;padding:26px 10px 9px;font:600 .85rem/1.25 'Space Grotesk',sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.add-reel-msg.bad{color:var(--err)}.add-reel-msg.ok{color:var(--c2)}
+.work-tools{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.work-tools input{flex:1;min-width:200px}.work-tools select{width:auto;min-width:170px}
+@media(max-width:640px){.add-reel-row{flex-direction:column}.work-tools select{width:100%}}

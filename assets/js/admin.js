@@ -124,4 +124,53 @@ function start(){api('GET','me').then(function(r){if(!r.ok)return login();S.user
 function login(msg){S.c=null;root.innerHTML='';var u=h('input',{type:'text',autocomplete:'username',id:'lu'}),p=h('input',{type:'password',autocomplete:'current-password',id:'lp'}),er=h('p',{class:'fe',role:'alert'},msg||''),b=h('button',{class:'btn',type:'submit'},'Sign in');
  root.appendChild(h('form',{class:'glass a-login',onsubmit:function(e){e.preventDefault();er.textContent='';b.disabled=true;api('POST','login',{user:u.value.trim(),pass:p.value}).then(function(r){b.disabled=false;if(r.ok)start();else{er.textContent=r.j.error||'Sign in failed.';p.value=''}})}},[h('h1',{},'Admin Panel'),h('p',{class:'sub'},'Sign in to manage your website.'),h('div',{class:'af'},[h('label',{for:'lu'},'Username'),u]),h('div',{class:'af'},[h('label',{for:'lp'},'Password'),p]),er,b]));u.focus()}
 window.addEventListener('beforeunload',function(e){if(S.dirty){e.preventDefault();e.returnValue=''}});
+
+/* hmAddReel: advanced My Work tools (2026-12-23) */
+function ytId(u){u=String(u||'').trim();var m=u.match(/(?:youtube\.com\/(?:shorts\/|watch\?[^#]*v=|embed\/|live\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/)||u.match(/^([A-Za-z0-9_-]{11})$/);return m?m[1]:''}
+function isReelItem(w){return wRatio(w.cat)=='9:16'||/reel|short/i.test(w.cat||'')}
+function dupReel(id){return S.c.work.filter(function(w){return ytId(w.url)==id})}
+function workIssues(){var seen={},dups=[],fixed=0;S.c.work.forEach(function(w){if(isReelItem(w)&&w.all=='1'){w.all='';fixed++}var id=ytId(w.url);if(id){var k=w.cat+'|'+id;if(seen[k])dups.push(w.title||id);seen[k]=1}});return{dups:dups,fixed:fixed}}
+var _save=save;
+save=function(btn){var iss=workIssues();if(iss.dups.length){toast('Duplicate video in same section: '+iss.dups[0]+'. Remove one, then save.',1);if(bar)$('span',bar).textContent='Not saved: duplicate video found';return}
+ if(iss.fixed)toast(iss.fixed+' reel(s) removed from All Videos. Reels stay in Reels only.');
+ if(bar)$('span',bar).textContent='Saving...';_save(btn);
+ var iv=setInterval(function(){if(btn.disabled)return;clearInterval(iv);if(bar&&!S.dirty)$('span',bar).textContent='Saved '+new Date().toLocaleTimeString()+'. Changes are live.'},400)};
+function enhanceWork(el){
+ var secs=[].slice.call(el.querySelectorAll('section.ab')),sec=secs.filter(function(x){var t=x.querySelector('h3');return t&&/Videos, reels/.test(t.textContent)})[0];if(!sec)return;
+ var panel=h('div',{class:'add-reel'},[h('h4',{},'Add a Reel'),h('p',{class:'nt'},'Paste a YouTube Shorts link or video ID. It goes to Reels only, never to All Videos.')]);
+ var link=h('input',{type:'text',placeholder:'https://youtube.com/shorts/... or video ID','aria-label':'YouTube Shorts link or video ID'});
+ var title=h('input',{type:'text',placeholder:'Title, e.g. Real Estate Reel','aria-label':'Reel title'});
+ var msg=h('p',{class:'nt add-reel-msg',role:'status','aria-live':'polite'},'');
+ var prev=h('div',{class:'reel-prev'},[h('span',{class:'pl'},'▶'),h('span',{class:'reel-prev-t'},'Preview')]);
+ function refresh(){var id=ytId(link.value),dup=id?dupReel(id):[];
+  prev.style.backgroundImage=id?'url(https://i.ytimg.com/vi/'+id+'/hqdefault.jpg)':'';
+  $('.reel-prev-t',prev).textContent=title.value||'Preview';
+  msg.textContent=!link.value?'':!id?'Link bujha jay nai. Shorts link ba 11 character video ID dao.':dup.length?'Ei video already ache: '+(dup[0].title||id)+' ('+dup[0].cat+'). Duplicate add hobe na.':'Ready. Reels section e jabe, All Videos e na.';
+  msg.className='nt add-reel-msg'+((link.value&&(!id||dup.length))?' bad':' ok');return{id:id,dup:dup}}
+ link.oninput=title.oninput=refresh;
+ function add(saveNow){var r=refresh();if(!r.id||r.dup.length)return toast(msg.textContent||'Age thik link dao.',1);
+  S.c.work.unshift({url:'https://youtube.com/shorts/'+r.id,cat:'reels',img:'',title:title.value.trim()||'Real Estate Reel',all:'',recent:''});dirty();
+  toast('Reel added to Reels only. '+(saveNow?'Saving...':'Press Save changes to make it live.'));show('work');
+  if(saveNow){var b=bar?bar.querySelector('button'):null;if(b)save(b)}}
+ panel.appendChild(h('div',{class:'af'},[h('label',{},'Shorts link / video ID'),link]));
+ panel.appendChild(h('div',{class:'af'},[h('label',{},'Title'),title]));
+ panel.appendChild(h('div',{class:'add-reel-row'},[prev,h('div',{},[msg,h('div',{class:'row2'},[h('button',{class:'btn sm',type:'button',onclick:function(){add(false)}},'Add reel'),h('button',{class:'btn sm',type:'button',onclick:function(){add(true)}},'Add reel & save')])])]));
+ sec.insertBefore(panel,sec.children[2]||null);
+ var tools=h('div',{class:'work-tools'},[h('input',{type:'search',placeholder:'Search videos by title, link or section','aria-label':'Search videos'})]);
+ var sel=h('select',{'aria-label':'Filter videos'},[['','All items'],['reels','Reels only'],['all','In All Videos'],['recent','Recent on Home'],['dup','Duplicates / warnings']].map(function(p){return h('option',{value:p[0]},p[1])}));
+ tools.appendChild(sel);sec.insertBefore(tools,panel.nextSibling);
+ var items=[].slice.call(sec.querySelectorAll('.ls > details.item'));
+ items.forEach(function(d,n){var w=S.c.work[n];if(!w)return;var sum=d.querySelector('summary'),tt=d.querySelector('.tt');
+  var badges=[];if(isReelItem(w))badges.push('REEL');if(w.all=='1')badges.push('ALL');if(w.recent=='1')badges.push('RECENT');
+  if(isReelItem(w)&&w.all=='1')badges.push('WARNING: reel in All');
+  var id=ytId(w.url);if(id&&dupReel(id).length>1)badges.push('DUPLICATE');
+  if(badges.length&&tt)tt.textContent=tt.textContent+'  ['+badges.join(' · ')+']';
+  var top=h('button',{type:'button',class:'btn ghost sm',onclick:function(e){e.preventDefault();e.stopPropagation();if(n>0){S.c.work.splice(n,1);S.c.work.unshift(w);dirty();show('work');toast('Moved to top. Press Save changes.')}}},'Top');
+  if(sum)sum.appendChild(top);d.dataset.hm=(w.title+' '+w.url+' '+w.cat+' '+badges.join(' ')).toLowerCase()});
+ function filt(){var q=tools.querySelector('input').value.toLowerCase(),f=sel.value;
+  items.forEach(function(d,n){var w=S.c.work[n]||{},showIt=(!q||d.dataset.hm.indexOf(q)>-1)&&(!f||(f=='reels'&&isReelItem(w))||(f=='all'&&w.all=='1')||(f=='recent'&&w.recent=='1')||(f=='dup'&&/duplicate|warning/.test(d.dataset.hm)));d.style.display=showIt?'':'none'})}
+ tools.querySelector('input').oninput=filt;sel.onchange=filt;
+}
+var _workView=V.work;V.work=function(el){_workView(el);try{enhanceWork(el)}catch(e){toast('Work tools load hoy nai: '+e.message,1)}};
+
 start()})();
